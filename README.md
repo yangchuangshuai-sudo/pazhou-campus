@@ -2,7 +2,7 @@
 
 [从红色内校门开始](https://yangchuangshuai-sudo.github.io/pazhou-campus/) · [从灰色外校门步行进校](https://yangchuangshuai-sudo.github.io/pazhou-campus/#entry) · [俯瞰全校](https://yangchuangshuai-sudo.github.io/pazhou-campus/#aerial)
 
-你是广州航海学院琶洲校区的新生杨创圳。穿过树荫下的校道，到红色内校门的斑马线前找学姐领取校园卡。进门左边是 A2 礼堂，右边是图书馆。沿校道走到大草坪，能看到 GMU 字母和两位小水手。
+你是广州航海学院琶洲校区的新生杨创圳。从灰色外校门沿树荫校道走到十字路口，左手边是宿舍区，右手边是图书馆和教学楼所在的教学区。右转后，在红色内校门的斑马线前找学姐领取校园卡。穿过红色校门，左边是 A2 礼堂，右边是图书馆。沿校道走到大草坪，能看到 GMU 字母和两位小水手。
 
 从教学区出来，过马路到生活区，可以去 B4 航海餐厅吃点心、在 B5 学生公寓找舍友、到篮球场投篮。想看看校园的布局，可以切换航拍视角。
 
